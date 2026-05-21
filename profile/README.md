@@ -8,8 +8,7 @@ Current interests span AI/ML research, security tooling, infrastructure engineer
 
 ### Public Projects
 
-- **[altais-mcp](https://github.com/gl-tches/altais-mcp)** — Modular MCP server providing security analysis for AI coding agents. 132 tools, 24 modules, zero network calls.
-- [![npm](https://img.shields.io/npm/v/altais-mcp)](https://www.npmjs.com/package/altais-mcp)
+- **[altais-mcp](https://github.com/gl-tches/altais-mcp)** — Modular MCP server providing security analysis for AI coding agents. 132 tools, 24 modules, zero network calls.[![npm](https://img.shields.io/npm/v/altais-mcp)](https://www.npmjs.com/package/altais-mcp)
 
 ### Areas of Work
 
